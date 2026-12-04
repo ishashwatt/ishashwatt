@@ -165,8 +165,10 @@ shashwat = {
 ## ⚡ Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [ishashwatt/AgriChain](https://github.com/ishashwatt/AgriChain)<br>
-2. ⬆️ Pushed undefined commit(s) to [ishashwatt/E-Bot](https://github.com/ishashwatt/E-Bot)<br>
+1. ⬆️ Pushed undefined commit(s) to [ishashwatt/Lexi-A-Legal-Guardian](https://github.com/ishashwatt/Lexi-A-Legal-Guardian)<br>
+2. ⬆️ Pushed undefined commit(s) to [ishashwatt/Lexi-A-Legal-Guardian](https://github.com/ishashwatt/Lexi-A-Legal-Guardian)<br>
+3. ⬆️ Pushed undefined commit(s) to [ishashwatt/AgriChain](https://github.com/ishashwatt/AgriChain)<br>
+4. ⬆️ Pushed undefined commit(s) to [ishashwatt/E-Bot](https://github.com/ishashwatt/E-Bot)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
