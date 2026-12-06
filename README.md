@@ -167,9 +167,9 @@ shashwat = {
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [ishashwatt/Chemizer-Analytics](https://github.com/ishashwatt/Chemizer-Analytics)<br>
 2. ⬆️ Pushed undefined commit(s) to [ishashwatt/Chemizer-Analytics](https://github.com/ishashwatt/Chemizer-Analytics)<br>
-3. ⬆️ Pushed undefined commit(s) to [ishashwatt/Lexi-A-Legal-Guardian](https://github.com/ishashwatt/Lexi-A-Legal-Guardian)<br>
+3. ⬆️ Pushed undefined commit(s) to [ishashwatt/Chemizer-Analytics](https://github.com/ishashwatt/Chemizer-Analytics)<br>
 4. ⬆️ Pushed undefined commit(s) to [ishashwatt/Lexi-A-Legal-Guardian](https://github.com/ishashwatt/Lexi-A-Legal-Guardian)<br>
-5. ⬆️ Pushed undefined commit(s) to [ishashwatt/AgriChain](https://github.com/ishashwatt/AgriChain)<br>
+5. ⬆️ Pushed undefined commit(s) to [ishashwatt/Lexi-A-Legal-Guardian](https://github.com/ishashwatt/Lexi-A-Legal-Guardian)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
