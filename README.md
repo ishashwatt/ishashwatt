@@ -165,11 +165,11 @@ shashwat = {
 ## ⚡ Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [ishashwatt/Chemizer-Analytics](https://github.com/ishashwatt/Chemizer-Analytics)<br>
-2. ⬆️ Pushed undefined commit(s) to [ishashwatt/Chemizer-Analytics](https://github.com/ishashwatt/Chemizer-Analytics)<br>
+1. ⬆️ Pushed undefined commit(s) to [shashrwatshukla/StockXpert](https://github.com/shashrwatshukla/StockXpert)<br>
+2. ⬆️ Pushed undefined commit(s) to [ishashwatt/PinkRibbon-Breast-Cancer-Detection-Platform](https://github.com/ishashwatt/PinkRibbon-Breast-Cancer-Detection-Platform)<br>
 3. ⬆️ Pushed undefined commit(s) to [ishashwatt/Chemizer-Analytics](https://github.com/ishashwatt/Chemizer-Analytics)<br>
-4. ⬆️ Pushed undefined commit(s) to [ishashwatt/Lexi-A-Legal-Guardian](https://github.com/ishashwatt/Lexi-A-Legal-Guardian)<br>
-5. ⬆️ Pushed undefined commit(s) to [ishashwatt/Lexi-A-Legal-Guardian](https://github.com/ishashwatt/Lexi-A-Legal-Guardian)<br>
+4. ⬆️ Pushed undefined commit(s) to [ishashwatt/Chemizer-Analytics](https://github.com/ishashwatt/Chemizer-Analytics)<br>
+5. ⬆️ Pushed undefined commit(s) to [ishashwatt/Chemizer-Analytics](https://github.com/ishashwatt/Chemizer-Analytics)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
